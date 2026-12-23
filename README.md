@@ -10,13 +10,14 @@
 - **Okładki albumów** z plików, z folderu albo dobrane automatycznie.
 - **Korektor** z gotowymi i własnymi ustawieniami, także osobnymi dla wybranego albumu.
 - **Playlisty** układane jednym naciśnięciem + przy utworach, kolejka, wyłącznik czasowy, a na telefonie budzik, widżet i Android Auto.
-- **Wizualizacje i skórki**, po polsku i po angielsku.
+- **Wizualizacje w rytm muzyki**, także jako wygaszacz: fale wokół okładki oraz Kropla i Kryształ, które rysują wzory z granych nut. Do tego skórki; wszystko po polsku i po angielsku.
 
 ## Jak wygląda
 
 <p align="center"><img src="zrzuty/pc-stacje.jpg" width="100%" alt="Windows: lista stacji, a obok odtwarzacz z falami wokół okładki"></p>
 <p align="center"><img src="zrzuty/pc-muzyka.jpg" width="32%" alt="Windows: albumy z folderu z muzyką"> <img src="zrzuty/pc-playlista.jpg" width="32%" alt="Windows: układanie playlisty, przy każdym utworze przycisk +"> <img src="zrzuty/pc-korektor.jpg" width="32%" alt="Windows: korektor dźwięku"></p>
-<p align="center"><img src="zrzuty/telefon-stacje.jpg" width="19%" alt="Android: stacje"> <img src="zrzuty/telefon-muzyka.jpg" width="19%" alt="Android: albumy"> <img src="zrzuty/telefon-playlista.jpg" width="19%" alt="Android: układanie playlisty"> <img src="zrzuty/telefon-fale.jpg" width="19%" alt="Android: odtwarzacz z falami wokół okładki"> <img src="zrzuty/telefon-korektor.jpg" width="19%" alt="Android: korektor dźwięku"></p>
+<p align="center"><img src="zrzuty/pc-kropla.jpg" width="49%" alt="Wygaszacz Kropla: wzory z granych nut wokół okładki"> <img src="zrzuty/pc-krysztal.jpg" width="49%" alt="Wygaszacz Kryształ: mozaika z granych nut wokół okładki"></p>
+<p align="center"><img src="zrzuty/telefon-stacje.jpg" width="16%" alt="Android: stacje"> <img src="zrzuty/telefon-muzyka.jpg" width="16%" alt="Android: albumy"> <img src="zrzuty/telefon-playlista.jpg" width="16%" alt="Android: układanie playlisty"> <img src="zrzuty/telefon-fale.jpg" width="16%" alt="Android: odtwarzacz z falami wokół okładki"> <img src="zrzuty/telefon-kropla.jpg" width="16%" alt="Android: odtwarzacz z Kroplą"> <img src="zrzuty/telefon-korektor.jpg" width="16%" alt="Android: korektor dźwięku"></p>
 
 <p align="center"><sub>Stacje, wykonawcy i okładki na zrzutach są zmyślone. / The stations, artists and covers shown are made up.</sub></p>
 
